@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venera Print калькулятор</title>
+<meta name="claude:search" content="Демо-сайт типографии и рекламного агентства Venera Print. Клиент выбирает услугу, например наклейки, баннер или визитки, вводит размер и тираж и сразу видит цену и дату готовности. Заявка собирается в корзину и отправляется в WhatsApp. Тёмно-фиолетовый фирменный стиль с розовыми и бирюзовыми акцентами, похоже на онлайн-калькулятор печати.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2c1554"/><path d="M8 11l8 18 5-11" fill="none" stroke="#22c3a0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 29V11h6a5 5 0 010 10h-6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>VENERA <b>PRINT</b></span>
+    </a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#how">Как это работает</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn-pink" href="#order">Моя заявка</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Печать и реклама с ценой за минуту</h1>
+      <p>Выберите услугу, укажите размер и тираж. Цена и дата готовности посчитаются сразу. Заявку отправите менеджеру в WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-pink" href="#services">Рассчитать заказ</a>
+        <a class="btn btn-ghost" href="#how">Как это работает</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><strong class="load"><span class="dot" id="load-dot"></span><span id="load-label"></span></strong>Загрузка производства сейчас</div>
+        <div class="fact"><strong id="svc-count"></strong>услуг в калькуляторе</div>
+        <div class="fact"><strong>Экспресс</strong>готово завтра</div>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Лист наклеек, рулон баннера, кружка и визитка">
+      <circle cx="400" cy="200" r="190" fill="#2c1554"/>
+      <circle cx="120" cy="360" r="80" fill="#ec1c7e" opacity=".9"/>
+      <ellipse cx="300" cy="418" rx="230" ry="14" fill="#12052a"/>
+      <g transform="rotate(-8 250 210)">
+        <rect x="120" y="60" width="250" height="320" rx="14" fill="#12052a" transform="translate(10 12)"/>
+        <rect x="120" y="60" width="250" height="320" rx="14" fill="#fbf8ff"/>
+        <rect x="120" y="60" width="250" height="320" rx="14" fill="none" stroke="#e1d6f2" stroke-width="2"/>
+        <g id="stk"></g>
+        <path d="M330 340 q30 -6 40 -40 l0 66 q0 14 -14 14 l-60 0 q20 -10 34 -40z" fill="#e1d6f2"/>
+      </g>
+      <g>
+        <rect x="390" y="240" width="140" height="160" rx="10" fill="#ec1c7e"/>
+        <rect x="390" y="240" width="40" height="160" fill="#12052a" opacity=".15"/>
+        <text x="468" y="316" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="26" fill="#fff">ВАШ</text>
+        <text x="468" y="346" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="20" fill="#ffd3e7">БАННЕР</text>
+        <ellipse cx="460" cy="240" rx="78" ry="16" fill="#d8d0e6"/>
+        <rect x="382" y="222" width="156" height="20" fill="#c3b8d6"/>
+        <ellipse cx="460" cy="222" rx="78" ry="16" fill="#efe8f8"/>
+        <ellipse cx="460" cy="222" rx="18" ry="5" fill="#8a7ca3"/>
+      </g>
+      <g>
+        <path d="M60 230 h80 v90 q0 20 -20 20 h-40 q-20 0 -20 -20z" fill="#22c3a0"/>
+        <path d="M60 230 h22 v110 h-2 q-20 0 -20 -20z" fill="#1aa386"/>
+        <path d="M140 250 q34 0 34 30 t-34 30" fill="none" stroke="#22c3a0" stroke-width="12"/>
+        <ellipse cx="100" cy="230" rx="40" ry="9" fill="#9ce9d6"/>
+        <text x="104" y="292" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="22" fill="#0b2a24">VP</text>
+      </g>
+      <g transform="rotate(10 200 60)">
+        <rect x="150" y="18" width="126" height="72" rx="8" fill="#12052a" transform="translate(6 6)"/>
+        <rect x="150" y="18" width="126" height="72" rx="8" fill="#22c3a0"/>
+        <rect x="164" y="34" width="54" height="8" rx="4" fill="#0b2a24"/>
+        <rect x="164" y="50" width="80" height="6" rx="3" fill="#0b2a24" opacity=".5"/>
+        <rect x="164" y="62" width="64" height="6" rx="3" fill="#0b2a24" opacity=".5"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Как это работает</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Выберите услугу</h3><p>Наклейки, баннер, визитки, мерч и другое.</p></div>
+      <div class="step"><b>2</b><h3>Укажите параметры</h3><p>Размер, тираж, материал и опции. Цена считается сразу.</p></div>
+      <div class="step"><b>3</b><h3>Выберите срочность</h3><p>Видно точную дату готовности с учётом загрузки.</p></div>
+      <div class="step"><b>4</b><h3>Отправьте заявку</h3><p>Она уйдёт менеджеру в WhatsApp. Работа начнётся после оплаты.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="shop">
+    <div>
+      <div class="head">
+        <h2>Что будем печатать?</h2>
+        <span class="small">Цены тестовые, для демонстрации</span>
+      </div>
+      <div class="chips" id="cats"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <aside class="order" id="order">
+      <h2>Ваша заявка</h2>
+      <ul class="cart" id="cart"></ul>
+      <div>
+        <div class="small" style="margin-bottom:6px">Срочность</div>
+        <div class="seg" id="urg"></div>
+      </div>
+      <div class="ready"><span class="dot" id="ready-dot"></span><span id="ready">Добавьте услугу</span></div>
+      <div class="sum">
+        <div class="row small"><span>Позиции</span><span id="subtotal">0 ₸</span></div>
+        <div class="row small"><span>Надбавка за срочность</span><span id="extra">0 ₸</span></div>
+        <div class="row"><span>Итого</span><span class="total" id="total">0 ₸</span></div>
+      </div>
+      <form class="f" id="form" novalidate>
+        <label>Имя или компания<input type="text" id="name" autocomplete="name" placeholder="Например, ТОО Альфа"></label>
+        <label>Телефон<input type="tel" id="phone" autocomplete="tel" placeholder="+7 7__ ___ __ __"></label>
+        <label>Комментарий<textarea id="comment" placeholder="Цвета, адрес доставки, пожелания"></textarea></label>
+        <label>Макет (если есть)<input type="file" id="file"></label>
+        <div class="err" id="form-err" role="alert"></div>
+        <button class="btn btn-pink" id="send" type="submit">Отправить заявку менеджеру</button>
+        <span class="small">Менеджер проверит макет и подтвердит цену и срок.</span>
+      </form>
+    </aside>
+  </div>
+</section>
+
+<footer id="contacts">
+  <div class="wrap">
+    <div><strong>Venera Print</strong><br>Печать, реклама, сувениры</div>
+    <div>WhatsApp: <strong id="wa-label"></strong><br><span class="small" style="color:#cbbde3">Тестовый номер</span></div>
+    <div class="small" style="color:#cbbde3;max-width:26em">Демо-версия. Цены и сроки тестовые. Точную сумму подтверждает менеджер.</div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><div><div class="small" style="color:#cbbde3">Итого</div><strong id="mtotal">0 ₸</strong></div><a class="btn btn-pink" href="#order">К заявке</a></div>
+<div class="ov hide" id="ov"></div>
+<div class="toast hide" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/schedule.js"></script>
+<script src="js/crm.js"></script>
+<script src="js/whatsapp.js"></script>
+<script src="js/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
